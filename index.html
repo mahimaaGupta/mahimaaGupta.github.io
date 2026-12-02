@@ -63,6 +63,27 @@
       display: block;
       margin-bottom: 18px;
     }
+    .custom-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .custom-list li {
+      position: relative;
+      padding-left: 24px; /* Space reserved for the custom bullet */
+      margin-bottom: 10px;
+    }
+
+    /* Option A: Clean geometric arrow (default below) */
+    .custom-list li::before {
+      content: "→"; /* Change this symbol to anything you like */
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--link-color); /* Matches your link accent color */
+      font-weight: bold;
+    }
 
     .sidebar h1 {
       font-size: 22px;
@@ -190,17 +211,17 @@
     
     <!-- LEFT DIVISION: Photo & Contact Details -->
     <aside class="sidebar">
-      <img src="images/IMG_8867.jpg" alt="Mahima Gupta" class="profile-pic">
+      <img src="images/profile_pic.jpg" alt="Mahima Gupta" class="profile-pic">
       <h1>Mahima Gupta</h1>
       <div class="role">
-        PhD Researcher<br>
+        PhD Student<br>
         Department of Computer Science<br>
       </div>
 
       <ul class="contact-list">
         <li>
           <span class="contact-label">Email</span>
-          <a href="mailto:mahimaguptamng@gmail.com">you@example.com</a>
+          <a href="mailto:mahimaguptamng@gmail.com">mahimaguptamng@gmail.com</a>
         </li>
         <li>
           <span class="contact-label">Office / Location</span>
@@ -232,9 +253,11 @@
 
       <section>
         <h2>Interests</h2>
-        <ul class="news-list">
-          <li><span class="news-date">[Nov 2026]</span> Submitted our paper on bottleneck link localization.</li>
-          <li><span class="news-date">[Aug 2026]</span> Conducted multi-operator 5G field measurement campaigns.</li>
+        <ul class="custom-list">
+          <li>5G cellular performance and radio-layer telemetry analysis</li>
+          <li>Broadband bottleneck link localization and active network probing</li>
+          <li>Video conferencing Quality of Experience (QoE) in dense urban environments</li>
+          <li>Online anomaly detection for high-speed network traffic</li>
         </ul>
       </section>
 
